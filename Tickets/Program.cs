@@ -28,8 +28,9 @@ List<Ticket> tickets = new List<Ticket>()
     new StudentTicket(){ Owner = "Dorian"},
     new StudentTicket(){ Owner = "Oliwer"},
     new FamilyTicket(){ Owner = "Tak", People = 3},
+    new VIPTicket(){ Owner = "VitecP"},
 };
-Console.WriteLine("231");
+Console.WriteLine("221");
 var calculator = new PriceCalculator(tickets);
 
 tickets.Add(new SeniorTicket { Owner = "Pan Alojzy" });
