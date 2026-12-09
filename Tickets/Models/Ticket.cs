@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace Tickets.Models
+{
+    public class Ticket
+    {
+        public string Owner { get; set; } = "";
+    }
+}
