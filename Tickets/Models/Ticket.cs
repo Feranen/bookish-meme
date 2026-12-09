@@ -8,13 +8,13 @@ namespace Tickets.Models
     {
         public string Owner { get; set; } = "";
 
-        public virtual decimal GetPrice()
+        public virtual decimal GetPrice(Ticket ticket)
         {
             return 25m;
         }
         public override string ToString()
         {
-            return $"{Owner}: {GetPrice():F2} zł";
+            return $"{Owner}: {GetPrice(this):F2} zł";
         }
     }
 }
