@@ -6,5 +6,9 @@ namespace Tickets.Models
 {
     public class SeniorTicket : Ticket
     {
+        public override decimal GetPrice(Ticket ticket)
+        {
+            return 12m;
+        }
     }
 }

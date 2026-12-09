@@ -34,7 +34,7 @@ var calculator = new PriceCalculator();
 
 foreach (var ticket in tickets)
 {
-    Console.WriteLine($"{ticket.Owner}: {calculator.GetPrice(ticket):F2} zł");
+    Console.WriteLine($"{ticket.Owner}: {ticket.GetPrice(ticket):F2} zł");
 }
 
 Console.WriteLine($"Razem: {calculator.GetTotal(tickets):F2} zł");

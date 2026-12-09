@@ -7,5 +7,9 @@ namespace Tickets.Models
     public class FamilyTicket : Ticket
     {
         public int People { get; set; }
+        public override decimal GetPrice(Ticket ticket)
+        {
+            return 18m * People;
+        }
     }
 }

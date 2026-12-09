@@ -7,5 +7,10 @@ namespace Tickets.Models
     public class Ticket
     {
         public string Owner { get; set; } = "";
+
+        public virtual decimal GetPrice(Ticket ticket)
+        {
+            return 25m;
+        }
     }
 }
