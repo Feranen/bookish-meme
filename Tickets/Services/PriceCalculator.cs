@@ -26,14 +26,23 @@ namespace Tickets.Services
         //    return 25m;
 
         //}
-        public decimal GetTotal(List<Ticket> tickets)
+        private List<Ticket> _tickets = new List<Ticket>();
+        public PriceCalculator(List<Ticket> tickets) 
+        {
+            _tickets = tickets;
+        }
+        public decimal GetTotal()
         {
             decimal total = 0m;
-            foreach (Ticket ticket in tickets)
+            foreach (Ticket ticket in _tickets)
             {
                 total += ticket.GetPrice(ticket);
             }
             return total;
+        }
+        public override string ToString()
+        {
+            return $"Razem: {GetTotal():F2} zł";
         }
     }
 }

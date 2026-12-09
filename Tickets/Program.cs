@@ -29,12 +29,16 @@ List<Ticket> tickets = new List<Ticket>()
     new StudentTicket(){ Owner = "Oliwer"},
     new FamilyTicket(){ Owner = "Tak", People = 3},
 };
+Console.WriteLine("231");
+var calculator = new PriceCalculator(tickets);
 
-var calculator = new PriceCalculator();
-
+tickets.Add(new SeniorTicket { Owner = "Pan Alojzy" });
+ 
 foreach (var ticket in tickets)
 {
-    Console.WriteLine($"{ticket.Owner}: {ticket.GetPrice(ticket):F2} zł");
+    //Console.WriteLine($"{ticket.Owner}: {ticket.GetPrice(ticket):F2} zł");
+    Console.WriteLine(ticket);
 }
 
-Console.WriteLine($"Razem: {calculator.GetTotal(tickets):F2} zł");
+//Console.WriteLine($"Razem: {calculator.GetTotal():F2} zł");
+Console.WriteLine(calculator);

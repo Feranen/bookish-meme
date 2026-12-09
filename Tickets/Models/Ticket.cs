@@ -12,5 +12,9 @@ namespace Tickets.Models
         {
             return 25m;
         }
+        public override string ToString()
+        {
+            return $"{Owner}: {GetPrice(this):F2} zł";
+        }
     }
 }
